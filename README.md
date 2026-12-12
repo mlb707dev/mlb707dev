@@ -10,6 +10,8 @@ GTM leader building AI tools end to end with Claude as my pair programmer. Real 
 
 One app, three experiences. Each side gets what it has been missing at in-person events, and nothing learned on the floor is lost by Monday.
 
+**Content lab:** a booth's best pitch, made once and seen by everyone who stops by. AI drafts a short video from the company's own website, slides or notes; the team approves it, tailors it by role, and sees how it landed.
+
 [Contact us](https://www.theeventapp.ai/support) for a walkthrough. Status: private beta.
 
 ---
